@@ -5,4 +5,3 @@
 |03|Veereshkumar Rathod|Computer Science|Gaming|Bagalkot|
 
 
-

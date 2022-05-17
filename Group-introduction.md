@@ -1,4 +1,4 @@
-|sr.no.|name|branch|Hobbies|Adress|photo|
+|Sr.no.|Name|branch|Hobbies|Adress|photo|
 |------|----|------|-------|------|-----|
 |01|Vijaylaxmi Biradar |Electrical & Electronics |singing and playing badminton|Bijapur|![WhatsApp Image 2022-05-17 at 2 27 37 PM](https://user-images.githubusercontent.com/105476409/168772691-a774db2d-6aaf-4d2b-a8f0-b57bfeeb78a1.jpg)|
 |02|Shreya Dugani |Computer science| Dancing and playing |Belgaum|![exp](https://user-images.githubusercontent.com/105476578/168774312-9752e18f-6699-4101-8c5d-d5d59c7afd23.jpg)|

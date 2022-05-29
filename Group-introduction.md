@@ -7,5 +7,5 @@
 |05|Tushar Sanglikar|Biomedical|Photography|Hubballi|![](https://github.com/E-divison-2022/Group-3-Repo/blob/main/IMG_20211224_174038_949%20(1).jpg)|
 
 # PROBLEM STATEMENT
-## Exploration studio at KLEtech Belgavi is in need of Automatic Electronic component dispensing machine
-
+## Need Statement:-
+Exploration studio at KLEtech Belgavi is in need of Automatic Electronic component dispensing machine

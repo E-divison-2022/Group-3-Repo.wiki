@@ -37,7 +37,7 @@ Table 3: Objectives identified
 
 Design a machine such that the machine is semi automatic.The machine have to be used in the Kle_tech so that it should be portable .So that it can be carried every floor.The type of payment method  must be cash type . the machine should not exceed 3000 so that everyone can afford it easily.
 
-####1.4 Identifying Clints Constraints
+#### 1.4 Identifying Clints Constraints
 |sl.no|Constraints|
 |-----|-----------|
 |01|Machine should be maximum of 4-5kg|

@@ -28,7 +28,11 @@ Exploration studio at KLETECH Belagavi campus is in need of an automatic electro
 Table 3: Objectives identified
 |Sl.NO|Objectives|
 |-----|----------|
-|01|The machine should be semi automatic|
+|01|Machine should be semi automatic|
 |02|The machine should be portable|
 |03|The machine should accept only cash|
 |04|Machine should not exceed 3000|
+
+#### Problem Definition Version1.1
+
+Design a machine such that the machine is semi automatic.The machine have to be used in the Kle_tech so that it should be portable .So that it can be carried every floor.The type of payment method  must be cash type . the machine should not exceed 3000 so that everyone can afford it easily.

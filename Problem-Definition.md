@@ -1,0 +1,16 @@
+# Need statement:
+Exploration studio at KLETECH Belagavi campus is in need of an automatic electronic component dispensing machine.
+## 1.1 Question and answer
+|Sl.no.|Questions|Answer|Objective/Function/Constraint|
+|------|---------|------|-----------------------------|
+|01|should the machine be automatic or manual?|The machine should be semi-automatic|objective|
+|02|The machine should be fixed or portable?|The machine should be portable|Objective|
+|03|What should be the dry maximum weight of the machine?|The weight of the machine should be a maximum 4-5 kg|Constraint|
+|04|How many parts should the dispenser dispense?|It should dispense minimum 4 components|Constraint|
+|05|Dispenser should run on a battery or plug-in|The machine should run on a Plug-in power system|Function|
+|06|which payment method do you like to op? UPI Or Cash|The machine should except only cash|Objective|
+|07|What should be Storage space for each component?|The storage space for each component should be |_______|
+|08|Do you need any indications when the process is completed?|Yes we need a Green light when the dispenser dispenses the component|Function|
+|09|How many parts should the dispenser dispense at once?|The dispenser should only dispense one component at a time |Constraint|
+|10|What should be the cost of the dispenser?|It should not exceed 3000|Objective|
+|11|What should be the dimensions of the dispenser|The size of the dispenser should be 3ft*2ft|Constraint|

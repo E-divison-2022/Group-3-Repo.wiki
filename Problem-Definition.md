@@ -14,3 +14,11 @@ Exploration studio at KLETECH Belagavi campus is in need of an automatic electro
 |09|How many parts should the dispenser dispense at once?|The dispenser should only dispense one component at a time |Constraint|
 |10|What should be the cost of the dispenser?|It should not exceed 3000|Objective|
 |11|What should be the dimensions of the dispenser|The size of the dispenser should be 3ft*2ft|Constraint|
+
+## 1.2 Basic Survey and Requirements
+     Table 2: Observation from a literature survey 
+|SL.NO|Observation from Surveys|Requirements|
+|01|Weight of the machine|It should be easily portable|
+|02|Number of working hours|It should work for 8-10 hours|
+|03|Cost|Machine should be built in minimum budget|
+|04|Materials|Material used to build must be non toxic and light weight|

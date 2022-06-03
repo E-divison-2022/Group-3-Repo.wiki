@@ -47,7 +47,21 @@ Design a machine such that the machine is semi automatic.The machine have to be 
 
 ###### Problem Definition Version1.2
 
-Design a machine such that the machine is semi automatic.The machine have to be used in the Kle_tech so that it should be portable .So that it can be carried every floor.The type of payment method  must be cash type . the machine should not exceed 3000 so that everyone can afford it easily. The weight of the machine should be upto 4-5kg.The capacity  of the machine should be such that it should dispense minimum four components and one component should be dispensed at a time.The dimensions of the machine should be 3ft*2ft or may be less.
+Design a machine such that the machine is semi automatic.The machine have to be used in the KLE_tech so that it should be portable .So that it can be carried every floor.The type of payment method  must be cash type . the machine should not exceed 3000 so that everyone can afford it easily. The weight of the machine should be upto 4-5kg.The capacity  of the machine should be such that it should dispense minimum four components and one component should be dispensed at a time.The dimensions of the machine should be 3ft*2ft or may be less.
+
+####### Establish Functions
+|Sl.no|Functions|
+|-----|---------|
+|01|It should run on plug-in power system|
+|02|Green light indication when the component is dispensed|
+|03|Push the selected component for dispensing it|
+|04|Detect the component|
+|05|Button or pin system interference| 
+
+####### Problem Definition Version 1.3
+
+Design a machine such that the machine is semi automatic.The machine have to be used in the KLE_tech so that it should be portable .So that it can be carried every floor.The type of payment method  must be cash type . the machine should not exceed 3000 so that everyone can afford it easily. The weight of the machine should be upto 4-5kg.The capacity  of the machine should be such that it should dispense minimum four components and one component should be dispensed at a time.The dimensions of the machine should be 3ft*2ft or may be less.It should on a plugin power system.Green light should glow when the component is dispensed.The user should select the buttons provided to dispense the component required the  will get detected the component 
+
 
 
 

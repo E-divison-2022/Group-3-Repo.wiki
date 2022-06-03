@@ -6,6 +6,4 @@
 |04|Veereshkumar Rathod|Computer Science|Gaming|Bagalkot|![](https://github.com/E-divison-2022/Group-3-Repo/blob/main/WhatsApp%20Image%202022-05-17%20at%2012.14.05%20AM%20(1).jpg)|
 |05|Tushar Sanglikar|Biomedical|Photography|Hubballi|![](https://github.com/E-divison-2022/Group-3-Repo/blob/main/IMG_20211224_174038_949%20(1).jpg)|
 
-# PROBLEM DEFINATION
-## Need Statement:-
-Exploration studio at KLEtech Belgavi is in need of Automatic Electronic component dispensing machine
+

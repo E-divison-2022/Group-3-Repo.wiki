@@ -8,7 +8,7 @@ Exploration studio at KLETECH Belagavi campus is in need of an automatic electro
 |03|What should be the dry maximum weight of the machine?|The weight of the machine should be a maximum 4-5 kg|Constraint|
 |04|How many parts should the dispenser dispense?|It should dispense minimum 4 components|Constraint|
 |05|Dispenser should run on a battery or plug-in|The machine should run on a Plug-in power system|Function|
-|06|which payment method do you like to op? UPI Or Cash|The machine should except only cash|Objective|
+|06|which payment method do you like to opt UPI Or Cash|The machine should accept only cash|Objective|
 |07|What should be Storage space for each component?|The storage space for each component should be |_______|
 |08|Do you need any indications when the process is completed?|Yes we need a Green light when the dispenser dispenses the component|Function|
 |09|How many parts should the dispenser dispense at once?|The dispenser should only dispense one component at a time |Constraint|
@@ -23,3 +23,12 @@ Exploration studio at KLETECH Belagavi campus is in need of an automatic electro
 |02|Number of working hours|It should work for 8-10 hours|
 |03|Cost|Machine should be built in minimum budget|
 |04|Materials|Material used to build must be non toxic and light weight|
+
+### 1.3 Identifying Client's Objective
+Table 3: Objectives identified
+|Sl.NO|Objectives|
+|-----|----------|
+|01|The machine should be semi automatic|
+|02|The machine should be portable|
+|03|The machine should accept only cash|
+|04|Machine should not exceed 3000|

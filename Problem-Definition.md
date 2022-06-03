@@ -18,6 +18,7 @@ Exploration studio at KLETECH Belagavi campus is in need of an automatic electro
 ## 1.2 Basic Survey and Requirements
      Table 2: Observation from a literature survey 
 |SL.NO|Observation from Surveys|Requirements|
+|-----|------------------------|------------|
 |01|Weight of the machine|It should be easily portable|
 |02|Number of working hours|It should work for 8-10 hours|
 |03|Cost|Machine should be built in minimum budget|

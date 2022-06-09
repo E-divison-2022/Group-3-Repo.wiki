@@ -18,4 +18,4 @@
 |04|Space|6|-|++|Datum|+|
 |05|Cost|4|+|--|Datum|+|
 |06|Saftey|2|--|+|0|+|
-|07|Installation|1|+|_|Datum|+
+|07|Installation|1|+|_|Datum|+|
